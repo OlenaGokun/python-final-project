@@ -2,6 +2,16 @@
 
 A command-line application for managing contacts and independent text notes.
 
+## Team
+
+**Team name:** PyGirls
+
+| Team member | Role | Contributions |
+|-------------|------|---------------|
+| Galyna Kovbasenko | Team Leader | Project architecture, unit test setup, command development, and testing |
+| Olena Gokun | Scrum Master | Stand-up calls, GitHub Actions setup, command development, and testing |
+| Mariia Milevska | Developer | Command development, unit test coverage, and manual testing |
+
 ## Features
 
 - Store and manage contacts
